@@ -1,0 +1,125 @@
+/* Fonts */
+@font-face {
+    font-family: Minecraft;
+    src: url('Chiclet.ttf');
+}
+@font-face {
+    font-family: Minecraft;
+    src: url('Chiclet.ttf');
+    font-weight: bold;
+}
+@font-face {
+    font-family: Minecraft;
+    src: url('Chiclet.ttf');
+    font-style: italic;
+}
+@font-face {
+    font-family: Minecraft;
+    src: url('Chiclet.ttf');
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Body & Layout */
+body {
+    font-family: 'Minecraft';
+    color: #5057A1;
+    display: flex;
+    justify-content: center;
+    image-rendering: pixelated;
+    background-color: #5057A1;
+    background-image: url('bggg.png');
+    background-repeat: repeat;
+    margin: 0;
+    padding: 0;
+}
+
+#all {
+    width: 650px;
+    height: 801px;
+    padding: 65px;
+    margin: 0 auto;
+}
+
+#main {
+    width: 650px;
+    height: 801px;
+    padding: 15px;
+    margin-top: -15px;
+    background-color: #54FF95;
+    border: 5px solid #5057A1;
+    overflow: auto;
+}
+
+/* Text & headings */
+h1, h2, h3 {
+    color: #5057A1;
+}
+
+h1 {
+    font-size: 25px;
+}
+
+strong {
+    color: #5057A1;
+}
+
+p, summary {
+    font-size: 15px;
+    color: #5057A1;
+}
+
+a {
+    color: #5057A1;
+}
+
+/* Outlined text style for main blocks */
+.outlined-text {
+    color: #5057A1;
+    text-shadow: 
+        -1px -1px 0 #54FF95,
+        1px -1px 0 #54FF95,
+        -1px  1px 0 #54FF95,
+        1px  1px 0 #54FF95;
+    padding: 10px;
+    background-color: #54FF95;
+    margin: 10px 0;
+    border: 3px solid #5057A1;
+    text-align: center;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #5057A1; }
+::-webkit-scrollbar-thumb { background: #54FF95; }
+::-webkit-scrollbar-thumb:hover { background: #50FFA0; }
+
+/* Buttons & links */
+button {
+    padding: 10px 20px;
+    background-color: #5057A1;
+    border: none;
+    color: #54FF95;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: #54FF95;
+    color: #5057A1;
+}
+
+.download-link {
+    display: inline-block;
+    margin: 20px auto;
+    padding: 15px 30px;
+    background-color: #5057A1;
+    color: #54FF95;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.download-link:hover {
+    background-color: #54FF95;
+    color: #5057A1;
+}
